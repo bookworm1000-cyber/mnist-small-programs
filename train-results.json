@@ -1,0 +1,12 @@
+{
+  "file": "digits48.lm",
+  "sha256": "90ed818d255bfa90e14f8230d543838ce59866d9721aca18c08489b11b7633da",
+  "nbytes": 48,
+  "train_correct": 57692,
+  "train_total": 60000,
+  "train_last_10000": 9663,
+  "model_pool": "family917.npy",
+  "index": 15,
+  "merit": 86213.43628906249,
+  "train_prediction_sha256": "99ba4e7276520affacfc8c3ebe11eddeae2c237393bce359993723a08aec8d5d"
+}

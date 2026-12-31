@@ -1,0 +1,10 @@
+{
+  "source": "digits48.lm",
+  "bytes": 48,
+  "sha256": "90ed818d255bfa90e14f8230d543838ce59866d9721aca18c08489b11b7633da",
+  "split": "test",
+  "correct": 9676,
+  "total": 10000,
+  "percent": 96.76,
+  "predictions_sha256": "8b8d9155463ec61cb0145b232f4620342cc068e0249cc7e7fa3e56ac9425a377"
+}
