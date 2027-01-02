@@ -1,0 +1,6 @@
+{
+  "split": "qmnist",
+  "n": 50000,
+  "right": 47443,
+  "answers_sha256": "c04b620ae569cb6307dadaa09a33e0a879b05ff3a8e5789e903c0cbcf36e4f10"
+}

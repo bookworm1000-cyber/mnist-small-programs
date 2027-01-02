@@ -1,0 +1,22 @@
+{
+  "bytes": 44,
+  "file_hash": "11a54ac54d5d1ece6ed3b695102d56ce26a7072b2579e788360cb8e1e1a66aa8",
+  "hex": "56774182924a35466beb7b4cdab0de98306b24d4d785d73e380788586f38e82ad991f14d90e61346e722d4ef",
+  "fit_n": 47310,
+  "validation_n": 9542,
+  "omit": [
+    4,
+    7,
+    14
+  ],
+  "geometry": [
+    7,
+    4,
+    5,
+    4,
+    6,
+    6
+  ],
+  "origin": "ref0.npz",
+  "candidates": 116
+}

@@ -1,0 +1,6 @@
+{
+  "split": "train",
+  "n": 60000,
+  "right": 56852,
+  "answers_sha256": "2e0d9bf83c357aa565079e8a7b588902e493e9d4c0a1e5c21f11d2c1b36e8029"
+}

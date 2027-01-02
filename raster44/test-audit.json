@@ -1,0 +1,11 @@
+{
+  "split": "test",
+  "n": 10000,
+  "right": 9571,
+  "answers_sha256": "902d04c795792bd93b056516f937929f49592c1c10f9d376baa4edada198f814",
+  "zero_weights_check": {
+    "n": 512,
+    "different": 469,
+    "predicted_digit": 0
+  }
+}
